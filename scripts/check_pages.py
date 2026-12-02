@@ -7,24 +7,24 @@ import xml.etree.ElementTree as ET
 
 root = Path(sys.argv[1] if len(sys.argv) > 1 else '_site')
 base = '/Biomedreader'
-version = '2.3.0'
-history_versions = ('2.2.3', '2.1', '2.0')
-expected_quark = {'windows': 'https://pan.quark.cn/s/8aea04fdb365',
- 'portable': 'https://pan.quark.cn/s/d74d615a6e02',
- 'apple': 'https://pan.quark.cn/s/843f4c05f924',
- 'intel': 'https://pan.quark.cn/s/e655eea55bb2'}
-filenames = {'windows': 'BiomedReader_Setup_2.3.0_x64.exe',
- 'portable': 'BiomedReader_2.3.0_Portable_x64.zip',
- 'apple': 'BiomedReader_2.3.0_macOS12_AppleSilicon.dmg',
- 'intel': 'BiomedReader_2.3.0_macOS12_Intel.dmg'}
-expected_hashes = {'windows': '767da179a6973fafb18808359a83a2d9b4f988bbf232cb5f487953a1fe21bb9c',
- 'portable': '2ba836341679a17bbad6be48595b74ffb653367a75cff21186abd197c037acfa',
- 'apple': '2bb0eaafd8f906d434a11109217137df032767d686083ed00696a13e93cec442',
- 'intel': '3ad069b03dc842ca98ae4d0af20226035ec0c8b8543da1581fe5035954d10960'}
-expected_sizes = {'windows': 199996767,
- 'portable': 305095987,
- 'apple': 453301115,
- 'intel': 528603377}
+version = '2.3.1'
+history_versions = ('2.3.0', '2.2.3', '2.1', '2.0')
+expected_quark = {'windows': 'https://pan.quark.cn/s/3a4904c26ff7',
+ 'portable': 'https://pan.quark.cn/s/c397e64d79a7',
+ 'apple': 'https://pan.quark.cn/s/34e912ddd58e',
+ 'intel': 'https://pan.quark.cn/s/0ed2cc8ff120'}
+filenames = {'windows': 'BiomedReader_Setup_2.3.1_x64.exe',
+ 'portable': 'BiomedReader_2.3.1_Portable_x64.zip',
+ 'apple': 'BiomedReader_2.3.1_macOS12_AppleSilicon.dmg',
+ 'intel': 'BiomedReader_2.3.1_macOS12_Intel.dmg'}
+expected_hashes = {'windows': '17818c8176a09bb6dbad7fbf90f6b17936f269670c7a304656444fc6295b6e12',
+ 'portable': 'b2848fe6e602857a498f90b6a363e00967f8d7b530e8f51685095b02028de00b',
+ 'apple': 'cf988f4f2a1dd0298b88f558cc62aebb26f5d51ec0b50d8e1a0a92bc69f25911',
+ 'intel': '421890fff5c4a849ba7b41ef4b0cf1ec28243e446a221dff9f371f3231594d68'}
+expected_sizes = {'windows': 200000756,
+ 'portable': 305113516,
+ 'apple': 453650697,
+ 'intel': 528670366}
 
 
 class Page(HTMLParser):
@@ -72,7 +72,7 @@ class Page(HTMLParser):
             self.chapters.append(self.chapter)
             self.lesson_images[self.chapter] = []
         if tag == 'img' and self.chapter:
-            assert values['src'].startswith(tuple(base + '/assets/guide-' + v + '/' for v in ('222','223','230')))
+            assert values['src'].startswith(tuple(base + '/assets/guide-' + v + '/' for v in ('222','223','230','231')))
             assert values.get('alt') and values.get('loading') == 'lazy'
             assert int(values['width']) > 0 and int(values['height']) > 0
             self.lesson_images[self.chapter].append(values['src'])
@@ -128,11 +128,16 @@ guide = pages['guide.html']
 assert all(guide.lesson_images.values()), {key for key, images in guide.lesson_images.items() if not images}
 assert len(guide.lesson_images['ai-deploy']) == 11
 assert any(src.endswith('/finder-result.webp') for src in guide.lesson_images['ai-find-articles'])
-assert sum(map(len, guide.lesson_images.values())) == 86
+assert sum(map(len, guide.lesson_images.values())) == 88
 assert all(any('/guide-223/' in src for src in guide.lesson_images[chapter]) for chapter in ddrimage_chapters)
 assert all(any('/guide-230/' in src for src in guide.lesson_images[chapter]) for chapter in (*skin_chapters,'favorites'))
 assert base + '/guide.html#ddrimage' in pages['index.html'].links
 guide_text = (root / 'guide.html').read_text(encoding='utf8')
+assert {'ddrimage-channel-settings', 'windows-uninstall', 'browser-cache'} <= guide.ids
+assert '50 篇' in guide_text and '15 秒' in guide_text and 'PMCID' in guide_text
+assert all(any('/guide-231/' in src for src in guide.lesson_images[chapter])
+           for chapter in ('ddrimage-foci', 'ddrimage-intensity'))
+assert not any('2.3.0' in line for line in (root/'index.html').read_text(encoding='utf8').splitlines())
 assert '布尔表达式只适用于 PubMed' in guide_text and 'Biomni' not in guide_text
 assert '默认 · biomedreader.cn' in guide_text and '备用入口 · workers.dev' in guide_text
 assert guide_text.count('操作后核对：') == 39
@@ -143,7 +148,7 @@ locations = [node.text for node in sitemap.iter('{http://www.sitemaps.org/schema
 assert len(locations) == 4
 assert all(link.startswith('https://amiba-xqq.github.io/Biomedreader/') for link in locations)
 assert 'Sitemap: https://amiba-xqq.github.io/Biomedreader/sitemap.xml' in (root / 'robots.txt').read_text()
-print('PASS: Jekyll rendered 4 pages, 45 illustrated chapters, all local links/assets/anchors, sitemap, 4 Quark links, 16 GitHub downloads and 4 SHA256 values.')
+print('PASS: Jekyll rendered 4 pages, 45 illustrated chapters, all local links/assets/anchors, sitemap, 4 Quark links, 20 GitHub downloads and 4 SHA256 values.')
 
 # The desktop updater consumes the same version and hashes as the download page.
 import json

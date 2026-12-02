@@ -1,41 +1,41 @@
 {
-  "version": "2.3.0",
-  "updated": "2026-11-27",
+  "version": "2.3.1",
+  "updated": "2026-12-02",
   "windows": {
     "name": "Windows 安装版",
-    "filename": "BiomedReader_Setup_2.3.0_x64.exe",
-    "github": "https://github.com/amiba-xqq/Biomedreader/releases/download/v2.3.0/BiomedReader_Setup_2.3.0_x64.exe",
-    "quark": "https://pan.quark.cn/s/8aea04fdb365",
-    "bytes": 199996767,
-    "sha256": "767da179a6973fafb18808359a83a2d9b4f988bbf232cb5f487953a1fe21bb9c",
+    "filename": "BiomedReader_Setup_2.3.1_x64.exe",
+    "github": "https://github.com/amiba-xqq/Biomedreader/releases/download/v2.3.1/BiomedReader_Setup_2.3.1_x64.exe",
+    "quark": "https://pan.quark.cn/s/3a4904c26ff7",
+    "bytes": 200000756,
+    "sha256": "17818c8176a09bb6dbad7fbf90f6b17936f269670c7a304656444fc6295b6e12",
     "display_size": "200.0 MB"
   },
   "portable": {
     "name": "Windows 完整目录版",
-    "filename": "BiomedReader_2.3.0_Portable_x64.zip",
-    "github": "https://github.com/amiba-xqq/Biomedreader/releases/download/v2.3.0/BiomedReader_2.3.0_Portable_x64.zip",
-    "quark": "https://pan.quark.cn/s/d74d615a6e02",
-    "bytes": 305095987,
-    "sha256": "2ba836341679a17bbad6be48595b74ffb653367a75cff21186abd197c037acfa",
+    "filename": "BiomedReader_2.3.1_Portable_x64.zip",
+    "github": "https://github.com/amiba-xqq/Biomedreader/releases/download/v2.3.1/BiomedReader_2.3.1_Portable_x64.zip",
+    "quark": "https://pan.quark.cn/s/c397e64d79a7",
+    "bytes": 305113516,
+    "sha256": "b2848fe6e602857a498f90b6a363e00967f8d7b530e8f51685095b02028de00b",
     "display_size": "305.1 MB"
   },
   "apple": {
     "name": "macOS · Apple Silicon",
-    "filename": "BiomedReader_2.3.0_macOS12_AppleSilicon.dmg",
-    "github": "https://github.com/amiba-xqq/Biomedreader_macos/releases/download/v2.3.0/BiomedReader_2.3.0_macOS12_AppleSilicon.dmg",
-    "quark": "https://pan.quark.cn/s/843f4c05f924",
-    "bytes": 453301115,
-    "sha256": "2bb0eaafd8f906d434a11109217137df032767d686083ed00696a13e93cec442",
-    "display_size": "453.3 MB"
+    "filename": "BiomedReader_2.3.1_macOS12_AppleSilicon.dmg",
+    "github": "https://github.com/amiba-xqq/Biomedreader_macos/releases/download/v2.3.1/BiomedReader_2.3.1_macOS12_AppleSilicon.dmg",
+    "quark": "https://pan.quark.cn/s/34e912ddd58e",
+    "bytes": 453650697,
+    "sha256": "cf988f4f2a1dd0298b88f558cc62aebb26f5d51ec0b50d8e1a0a92bc69f25911",
+    "display_size": "453.7 MB"
   },
   "intel": {
     "name": "macOS · Intel",
-    "filename": "BiomedReader_2.3.0_macOS12_Intel.dmg",
-    "github": "https://github.com/amiba-xqq/Biomedreader_macos/releases/download/v2.3.0/BiomedReader_2.3.0_macOS12_Intel.dmg",
-    "quark": "https://pan.quark.cn/s/e655eea55bb2",
-    "bytes": 528603377,
-    "sha256": "3ad069b03dc842ca98ae4d0af20226035ec0c8b8543da1581fe5035954d10960",
-    "display_size": "528.6 MB"
+    "filename": "BiomedReader_2.3.1_macOS12_Intel.dmg",
+    "github": "https://github.com/amiba-xqq/Biomedreader_macos/releases/download/v2.3.1/BiomedReader_2.3.1_macOS12_Intel.dmg",
+    "quark": "https://pan.quark.cn/s/0ed2cc8ff120",
+    "bytes": 528670366,
+    "sha256": "421890fff5c4a849ba7b41ef4b0cf1ec28243e446a221dff9f371f3231594d68",
+    "display_size": "528.7 MB"
   },
   "legacy": {
     "windows": {
@@ -125,6 +125,40 @@
       "bytes": 528491421,
       "sha256": "841f3e0c7bc093c6f5bd4ac69f073f79468190a42826a75f4099d7e5be931519",
       "display_size": "528.5 MB"
+    }
+  },
+  "archive_230": {
+    "windows": {
+      "name": "Windows 安装版",
+      "filename": "BiomedReader_Setup_2.3.0_x64.exe",
+      "github": "https://github.com/amiba-xqq/Biomedreader/releases/download/v2.3.0/BiomedReader_Setup_2.3.0_x64.exe",
+      "bytes": 199996767,
+      "sha256": "767da179a6973fafb18808359a83a2d9b4f988bbf232cb5f487953a1fe21bb9c",
+      "display_size": "200.0 MB"
+    },
+    "portable": {
+      "name": "Windows 完整目录版",
+      "filename": "BiomedReader_2.3.0_Portable_x64.zip",
+      "github": "https://github.com/amiba-xqq/Biomedreader/releases/download/v2.3.0/BiomedReader_2.3.0_Portable_x64.zip",
+      "bytes": 305095987,
+      "sha256": "2ba836341679a17bbad6be48595b74ffb653367a75cff21186abd197c037acfa",
+      "display_size": "305.1 MB"
+    },
+    "apple": {
+      "name": "macOS · Apple Silicon",
+      "filename": "BiomedReader_2.3.0_macOS12_AppleSilicon.dmg",
+      "github": "https://github.com/amiba-xqq/Biomedreader_macos/releases/download/v2.3.0/BiomedReader_2.3.0_macOS12_AppleSilicon.dmg",
+      "bytes": 453301115,
+      "sha256": "2bb0eaafd8f906d434a11109217137df032767d686083ed00696a13e93cec442",
+      "display_size": "453.3 MB"
+    },
+    "intel": {
+      "name": "macOS · Intel",
+      "filename": "BiomedReader_2.3.0_macOS12_Intel.dmg",
+      "github": "https://github.com/amiba-xqq/Biomedreader_macos/releases/download/v2.3.0/BiomedReader_2.3.0_macOS12_Intel.dmg",
+      "bytes": 528603377,
+      "sha256": "3ad069b03dc842ca98ae4d0af20226035ec0c8b8543da1581fe5035954d10960",
+      "display_size": "528.6 MB"
     }
   }
 }

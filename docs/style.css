@@ -293,11 +293,8 @@ ul,ol{padding-inline-start:1.5em}
   .course-grid-paths { grid-template-columns: repeat(6,minmax(0,1fr)); }
   .course-grid-paths > .course { grid-column: span 2; }
   .course-grid-paths > .course:nth-last-child(-n+2) { grid-column: span 3; }
-  .version-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+  .version-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
 }
 @media (min-width: 701px) and (max-width: 1000px) {
   .version-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
-}
-@media (min-width: 1140px) {
-  #versions .version-grid { grid-template-columns: repeat(5,minmax(0,1fr)); }
 }

@@ -49,7 +49,7 @@
   },
   "browser-entry": {
     "alt": "预印本来源范围及搜索范围选项",
-    "caption": "开始官网检索前，先在设置中确认要打开 bioRxiv、medRxiv 还是两个站点。上方步骤说明弹窗中的逐页读取操作。",
+    "caption": "开始检索前，在设置中选择 bioRxiv、medRxiv 或两个站点。结果页弹出后的读取流程见上方。",
     "width": 934,
     "height": 254
   },
@@ -546,5 +546,21 @@
     "width": 1440,
     "height": 760,
     "version": "2.3.0"
+  },
+  "ddrimage-foci-channels": {
+    "folder": "guide-231",
+    "version": "2.3.1",
+    "width": 450,
+    "height": 395,
+    "alt": "Foci 的实际通道 1 绿色和通道 2 DAPI，各有拉伸窗口、对比度和亮度",
+    "caption": "2.3.1 Foci 通道设置。此例 TIFF 的绿色在第 1 位，DAPI 在第 2 位。"
+  },
+  "ddrimage-intensity-channels": {
+    "folder": "guide-231",
+    "version": "2.3.1",
+    "width": 450,
+    "height": 444,
+    "alt": "核内相对荧光强度的绿色卡片含强度阈值，DAPI 卡片默认拉伸 0–255",
+    "caption": "2.3.1 核内相对荧光强度。蛋白通道还有强度阈值，DAPI 用于确定核边界。"
   }
 }
